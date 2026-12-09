@@ -2,7 +2,7 @@ library(tidyverse)
 library(lubridate)
 
 # ---------------------------------------------------------
-# 1. LOAD & COMBINE TWO MATCHING MONTHS (UPDATE FILENAMES)
+# 1. LOAD & COMBINE TWO MATCHING MONTHS
 # ---------------------------------------------------------
 
 id_cols <- cols(
