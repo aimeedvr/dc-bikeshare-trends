@@ -2,7 +2,7 @@
 
 **By Aimee Dastin**
 
-Across the Washington, D.C. region, Capital Bikeshare has evolved from a weekend tourist amenity into a core piece of daily commuter infrastructure—and electric bikes are driving much of that shift.
+Across the Washington, D.C. region, Capital Bikeshare has evolved from a weekend tourist amenity into a core piece of daily commuter infrastructure, and electric bikes are driving much of that shift.
 
 To examine how riders across the DMV are using the system today, I analyzed **506,773** official trip records from Capital Bikeshare’s public system data, comparing a full month of rides against the same period two years prior.
 
@@ -10,7 +10,7 @@ To examine how riders across the DMV are using the system today, I analyzed **50
 
 ### The 8 AM and 5 PM Commute Spike
 
-Hourly trip patterns show a sharp divide between weekday commuters and weekend riders. On weekdays, ridership surges in two distinct rush-hour peaks—at **8:00 AM** and **5:00 PM**—mirroring traditional Metro and office schedules. On weekends, trips build gradually through the late morning and peak in a broad afternoon plateau between **1:00 PM and 4:00 PM**.
+Hourly trip patterns show a sharp divide between weekday commuters and weekend riders. On weekdays, ridership surges in two distinct rush-hour peaks, at **8:00 AM** and **5:00 PM**, mirroring traditional Metro and office schedules. On weekends, trips build gradually through the late morning and peak in a broad afternoon plateau between **1:00 PM and 4:00 PM**.
 
 ![Weekday vs. Weekend Hourly Ridership](chart1_commute_peaks.png)
 
