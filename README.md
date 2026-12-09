@@ -23,7 +23,7 @@ Annual members accounted for **75.6%** of all trips in the latest month, undersc
 Comparing trip records across the two-year window shows a clear shift in fleet preference: even as overall November ridership dipped **7.1%** (from **545,635** trips in November 2024 to **506,773** in November 2026), electric bikes surged from **63.8%** of all rides to **73.5%**.
 
 ![E-Bike Share Growth](chart2_ebike_share.png)  
-**[Explore the interactive version of this chart on Datawrapper →](YOUR-DATAWRAPPER-LINK)**
+**[Explore the interactive version of this chart on Datawrapper →](https://datawrapper.dwcdn.net/pCghx/1/)**
 
 ---
 
