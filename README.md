@@ -4,7 +4,7 @@
 
 Across the Washington, D.C. region, Capital Bikeshare has evolved from a weekend tourist amenity into a core piece of daily commuter infrastructure—and electric bikes are driving much of that shift.
 
-To examine how riders across the DMV are using the system today, I analyzed **[TOTAL 2026 TRIPS]** official trip records from Capital Bikeshare’s public system data, comparing a full month of rides against the same period two years prior.
+To examine how riders across the DMV are using the system today, I analyzed **506,773** official trip records from Capital Bikeshare’s public system data, comparing a full month of rides against the same period two years prior.
 
 ---
 
@@ -14,13 +14,13 @@ Hourly trip patterns show a sharp divide between weekday commuters and weekend r
 
 ![Weekday vs. Weekend Hourly Ridership](chart1_commute_peaks.png)
 
-Annual members accounted for **[MEMBER %]%** of all trips in the latest month, underscoring how heavily the network relies on regular local commuters rather than one-time casual riders.
+Annual members accounted for **75.6%** of all trips in the latest month, underscoring how heavily the network relies on regular local commuters rather than one-time casual riders.
 
 ---
 
 ### E-Bikes Capture a Larger Share of Rides
 
-Comparing trip records across the two-year window shows a clear shift in fleet preference: electric bikes grew from **[2024 E-BIKE %]%** of all trips in 2024 to **[2026 E-BIKE %]%** in 2026, while overall monthly ridership rose **[GROWTH %]%**.
+Comparing trip records across the two-year window shows a clear shift in fleet preference: even as overall November ridership dipped **7.1%** (from **545,635** trips in November 2024 to **506,773** in November 2026), electric bikes surged from **63.8%** of all rides to **73.5%**.
 
 ![E-Bike Share Growth](chart2_ebike_share.png)  
 **[Explore the interactive version of this chart on Datawrapper →](YOUR-DATAWRAPPER-LINK)**
@@ -31,11 +31,11 @@ Comparing trip records across the two-year window shows a clear shift in fleet p
 
 Station-level demand remains heavily concentrated around major Metro transfer hubs, downtown employment corridors, and high-density residential neighborhoods. The five busiest starting stations in the latest month were:
 
-1. **[Station 1]** ([Count] trips)
-2. **[Station 2]** ([Count] trips)
-3. **[Station 3]** ([Count] trips)
-4. **[Station 4]** ([Count] trips)
-5. **[Station 5]** ([Count] trips)
+1. **Columbus Circle / Union Station** (4,868 trips)
+2. **14th & Irving St NW** (4,471 trips)
+3. **New Hampshire Ave & T St NW** (4,304 trips)
+4. **Eastern Market Metro** (3,835 trips)
+5. **15th & P St NW** (3,638 trips)
 
 ---
 
