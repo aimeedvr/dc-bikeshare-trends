@@ -1,10 +1,12 @@
+[← Back to Full Portfolio](https://aimeedvr.github.io/Data-Journalism-Portfolio/)
+
 # Rush Hour on Two Wheels: How E-Bikes and Commuters Are Reshaping D.C. Bikeshare
 
 **By Aimee Dastin**
 
 Across the Washington, D.C. region, Capital Bikeshare has evolved from a weekend tourist amenity into a core piece of daily commuter infrastructure, and electric bikes are driving much of that shift.
 
-To examine how riders across the DMV are using the system today, I analyzed **506,773** official trip records from Capital Bikeshare’s public system data, comparing a full month of rides against the same period two years prior.
+To examine how riders across the DMV are using the system today, I analyzed **1.05M+** official trip records from Capital Bikeshare’s public system data, comparing a full month of rides against the same period two years prior.
 
 ---
 
@@ -24,6 +26,10 @@ Comparing trip records across the two-year window shows a clear shift in fleet p
 
 ![E-Bike Share Growth](chart2_ebike_share.png)  
 **[Explore the interactive version of this chart on Datawrapper →](https://datawrapper.dwcdn.net/pCghx/1/)**
+
+#### Social Companion Graphic
+![Animated D.C. Bikeshare E-Bike Surge](images/bikeshare-motion.gif)
+*10-second animated stat reveal formatted for LinkedIn & Instagram Reels (Canva).*
 
 ---
 
