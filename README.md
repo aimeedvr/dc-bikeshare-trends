@@ -28,7 +28,7 @@ Comparing trip records across the two-year window shows a clear shift in fleet p
 **[Explore the interactive version of this chart on Datawrapper →](https://datawrapper.dwcdn.net/pCghx/1/)**
 
 #### Social Companion Graphic
-![Animated D.C. Bikeshare E-Bike Surge](images/bikeshare-motion.gif)
+![Animated D.C. Bikeshare E-Bike Surge](bikeshare-motion.gif)
 *10-second animated stat reveal formatted for LinkedIn & Instagram Reels (Canva).*
 
 ---
